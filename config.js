@@ -1,7 +1,5 @@
-/* إعدادات الواجهة — العدّل الوحيد اللي تحتاجه
-   API_URL: رابط تطبيق الويب من Apps Script (نشر ← إدارة عمليات النشر) وينتهي بـ /exec */
 window.APP_CONFIG = {
-  API_URL: '',
+  API_URL: 'https://script.google.com/macros/s/AKfycbyx91rnvImHiE23NZKq8vDrzFXtPNYxWjdec09jLHYOA4WvIpC1XmDgGVI2PKBHFUJmVg/exec',
   VERSION: '1.0.0',
   UPDATED: '2026-12-11',
   WHATS_NEW: [
