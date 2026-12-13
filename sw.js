@@ -1,7 +1,7 @@
 /* يحفظ ملفات الواجهة على الجوال عشان تفتح بسرعة. البيانات ما تنحفظ هنا أبداً.
    عند أي تحديث للواجهة: غيّر رقم VERSION تحت عشان يتحدث عند الكل. */
-var VERSION = 'mc-1.0.0';
-var FILES = ['./', 'index.html', 'styles.css', 'app.js', 'config.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
+var VERSION = 'mc-2.0.0';
+var FILES = ['./', 'index.html', 'styles.css', 'app.js', 'config.js', 'manifest.webmanifest', 'fonts/Tajawal-Regular.ttf', 'icons/icon-192.png', 'icons/apple-touch-icon.png', 'icons/cobrand-light.png', 'icons/cobrand-dark.png', 'icons/mark.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
 });
